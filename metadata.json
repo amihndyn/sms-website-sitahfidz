@@ -1,0 +1,6 @@
+{
+  "name": "SIMTAHFIDZ SD Islam Al Ikhlas",
+  "description": "Sistem Informasi Manajemen Tahfidz terintegrasi untuk mengelola setoran ziyadah, murajaah, tasmi', ujian hafalan, halaqah, absensi, target, rapor digital, dan laporan perkembangan santri SD Islam Al Ikhlas Tahun Ajaran 2027/2028.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
